@@ -84,7 +84,7 @@ body.dark-mode .sp-shots-section { background: #101710; }
 .sp-shots-header > p { color: #5a625a; font-size: 13px; line-height: 1.7; }
 body.dark-mode .sp-shots-header > p { color: var(--text-2); }
 .sp-shots-header .sp-pill { margin-bottom: 14px; }
-.sp-shot-grid { display: grid; grid-template-columns: repeat(5, minmax(215px, 1fr)); gap: 16px; margin-top: 34px; padding: 6px 4px 24px; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-color: color-mix(in srgb, var(--sp-green) 38%, transparent) transparent; }
+.sp-shot-grid { display: grid; grid-template-columns: repeat(2, minmax(215px, 300px)); justify-content: center; gap: 16px; margin-top: 34px; padding: 6px 4px 24px; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-color: color-mix(in srgb, var(--sp-green) 38%, transparent) transparent; }
 .sp-shot { min-width: 0; overflow: hidden; border-radius: 16px; box-shadow: 0 14px 32px rgba(58, 62, 46, .13); scroll-snap-align: start; transition: transform .3s var(--ease), box-shadow .3s var(--ease); }
 .sp-shot:hover { transform: translateY(-5px); box-shadow: 0 24px 50px rgba(58, 62, 46, .2); }
 .sp-shot img { width: 100%; height: auto; }
@@ -132,6 +132,7 @@ body.dark-mode .sp-shots-header > p { color: var(--text-2); }
 /* Closing CTA */
 .sp-cta { padding: 72px 0; color: #fff; background: var(--sp-green-deep); }
 .sp-cta-inner { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 50px; }
+.sp-store-links { display: flex; flex-wrap: wrap; gap: 10px; }
 .sp-cta .sp-kicker { color: #a3ccae; }
 .sp-cta h2 { max-width: 700px; }
 .sp-cta p { max-width: 560px; margin-top: 13px; color: rgba(255, 255, 255, .68); font-size: 13px; line-height: 1.7; }
@@ -171,7 +172,7 @@ body.dark-mode .sp-shots-header > p { color: var(--text-2); }
     .sp-hero-visual { min-height: 340px; }
     .sp-hero-shot { width: 62%; }
     .sp-note { min-width: 144px; padding: 10px 12px; }
-    .sp-shot-grid { grid-template-columns: repeat(5, minmax(72vw, 1fr)); margin-right: -14px; }
+    .sp-shot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-right: 0; }
     .sp-species-row { grid-template-columns: repeat(2, 1fr); }
     .sp-quiet-grid { grid-template-columns: 1fr; }
 }

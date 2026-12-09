@@ -77,7 +77,7 @@ body.dark-mode .cw-native-header > p { color: var(--text-2); }
 .cw-platform-pill { margin-bottom: 14px; background: rgba(255,255,255,.55); }
 .cw-platform-pill-ios { color: #2e4b37; }
 .cw-platform-pill-android { color: #8a4d29; border-color: rgba(138,77,41,.2); }
-.cw-shot-grid { display: grid; grid-template-columns: repeat(6, minmax(190px, 1fr)); gap: 16px; margin-top: 32px; overflow-x: auto; padding: 6px 4px 24px; scroll-snap-type: x proximity; scrollbar-color: color-mix(in srgb, var(--cw-green) 38%, transparent) transparent; }
+.cw-shot-grid { display: grid; grid-template-columns: repeat(2, minmax(190px, 300px)); justify-content: center; gap: 16px; margin-top: 32px; overflow-x: auto; padding: 6px 4px 24px; scroll-snap-type: x proximity; scrollbar-color: color-mix(in srgb, var(--cw-green) 38%, transparent) transparent; }
 .cw-shot { min-width: 0; overflow: hidden; border-radius: 14px; box-shadow: 0 14px 30px rgba(62,62,48,.11); scroll-snap-align: start; transition: transform .3s var(--ease), box-shadow .3s var(--ease); }
 .cw-shot:hover { transform: translateY(-5px); box-shadow: 0 22px 48px rgba(62,62,48,.17); }
 .cw-shot img { width: 100%; height: auto; }
@@ -104,7 +104,7 @@ body.dark-mode .cw-native-header > p { color: var(--text-2); }
     .cw-hero-visual { min-height: 380px; }
     .cw-platform-note-apple { left: -5px; }
     .cw-platform-note-android { right: -5px; }
-    .cw-shot-grid { grid-template-columns: repeat(6, minmax(230px, 1fr)); }
+    .cw-shot-grid { grid-template-columns: repeat(2, minmax(200px, 300px)); }
 }
 
 @media (max-width: 720px) {
@@ -132,6 +132,6 @@ body.dark-mode .cw-native-header > p { color: var(--text-2); }
     .cw-platform-note { min-width: 150px; padding: 10px 12px; }
     .cw-platform-note-apple { bottom: 16px; }
     .cw-platform-note-android { top: 18px; }
-    .cw-shot-grid { grid-template-columns: repeat(6, minmax(76vw, 1fr)); margin-right: -14px; }
+    .cw-shot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-right: 0; }
     .cw-capability-grid { grid-template-columns: 1fr; }
 }
