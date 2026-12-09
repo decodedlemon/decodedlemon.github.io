@@ -46,8 +46,8 @@
 .ms-pillar p { color: var(--ms-text-2); font-size: 13.5px; line-height: 1.7; }
 
 /* Screenshot strip */
-.ms-shots { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(200px, 1fr); gap: 16px; margin-top: 36px; overflow-x: auto; padding-bottom: 8px; scroll-snap-type: x mandatory; }
-.ms-shots img { width: 100%; border-radius: 16px; scroll-snap-align: start; box-shadow: 0 0 0 1px rgba(255, 255, 255, .06); }
+.ms-shots { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(180px, 280px); justify-content: center; gap: 16px; margin-top: 36px; overflow-x: auto; padding-bottom: 8px; scroll-snap-type: x mandatory; }
+.ms-shots img { display: block; width: 100%; height: auto; border-radius: 16px; scroll-snap-align: start; box-shadow: 0 0 0 1px rgba(255, 255, 255, .06); }
 
 /* Facts */
 .ms-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin-top: 36px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .06); border-radius: 14px; overflow: hidden; }
