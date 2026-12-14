@@ -7,10 +7,7 @@
     <link rel="canonical" href="https://decoded.ltd/slingshot-defender">
     <link rel="stylesheet" href="css/modern.css">
     <link rel="stylesheet" href="css/case-study.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="assets/studio/lemon.svg">
     <style>
         .case-hero {
             background: linear-gradient(135deg, #1a0a2e 0%, #2d1054 50%, #1a1a2e 100%);
@@ -28,48 +25,49 @@
         .world-item h4 { font-size: 0.9rem; font-weight: 700; color: var(--text); margin: 0; }
     </style>
 </head>
-<body>
+<body class="dark-mode">
 
-    <nav class="navbar" id="navbar">
+    <nav class="navbar" id="navbar" aria-label="Primary navigation">
         <div class="container nav-inner">
-            <a href="/" class="brand">
-                <img src="img/banner_logo.PNG" alt="Decoded Lemon">
-            </a>
+            <a href="/" class="brand"><img src="assets/studio/lemon.svg" alt="">Decoded Lemon</a>
             <div class="nav-links" id="nav-links">
-                <a href="/#expertise">Services</a>
                 <a href="/#projects">Work</a>
-                <a href="mailto:info@decoded.ltd" class="nav-contact">Get in Touch</a>
+                <a href="/#expertise">Services</a>
+                <a href="/#process">Process</a>
             </div>
             <div class="nav-right">
-                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
-                    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-                    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Switch to light mode" title="Switch time of day">
+                    <svg class="icon-sun" viewBox="0 0 22 22" aria-hidden="true"><path d="M10 0h2v4h-2zm0 18h2v4h-2zM0 10h4v2H0zm18 0h4v2h-4zM3 3h2v2H3zm14 0h2v2h-2zM3 17h2v2H3zm14 0h2v2h-2zM8 6h6v2h2v6h-2v2H8v-2H6V8h2z"/></svg>
+                    <svg class="icon-moon" viewBox="0 0 22 22" aria-hidden="true"><path d="M8 1h4v2h-2v7h2v2h2v1h5v-2h2v5h-2v2h-2v2H7v-2H4v-2H2V7h2V4h2V2h2zm8 1h2v2h2v2h-2v2h-2V6h-2V4h2z"/></svg>
                 </button>
-                <button class="menu-btn" id="menu-btn" aria-label="Toggle menu">
-                    <span></span><span></span><span></span>
-                </button>
+                <a href="mailto:info@decoded.ltd" class="nav-contact">Let’s talk <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12" stroke="currentColor" stroke-width="2.2" fill="none"/></svg></a>
+                <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
             </div>
         </div>
     </nav>
+    <script src="js/theme.js"></script>
 
     <header class="case-hero">
-        <div class="container">
-            <div class="case-hero-logo" style="background: rgba(255,255,255,0.1); border-radius: 20px;">
-                <img src="assets/slingshot-defender/logo_512.png" alt="Slingshot Defender Icon">
+        <div class="container product-pair">
+            <div>
+                <div class="case-hero-logo" style="background: rgba(255,255,255,0.1); border-radius: 20px;">
+                    <img src="assets/slingshot-defender/logo_512.png" alt="Slingshot Defender Icon">
+                </div>
+                <div style="margin-bottom: 1rem;">
+                    <span class="sd-tag">Mobile Game</span>
+                    <span class="sd-tag">Android</span>
+                    <span class="sd-tag">Arcade</span>
+                </div>
+                <h1>Slingshot <span style="color: #d5aaff;">Defender</span></h1>
+                <p>Drag, aim, and fire! Defend your castle from endless waves of enemies across 5 epic worlds.</p>
+                <div class="store-badges">
+                    <a href="https://play.google.com/store/apps/details?id=ltd.decoded.SlingshotDefender&pcampaignid=web_share" class="store-badge" target="_blank" rel="noopener noreferrer" aria-label="Get Slingshot Defender on Google Play">
+                        <svg width="20" height="22" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1L13 12.1v-.2L3.7 2.2l-.1.1z" fill="#00d2ff"/><path d="M16.3 15.2l-3.3-3.1v-.2l3.3-3.1.1.1 3.9 2.2c1.1.6 1.1 1.6 0 2.2l-3.9 2.2-.1-.3z" fill="#ffce00"/><path d="M16.4 15.1L13 12 3.6 21.7c.4.4 1 .4 1.7.1l11.1-6.3" fill="#ff3b30"/><path d="M16.4 8.9L5.3 2.6c-.7-.4-1.3-.3-1.7.1L13 12l3.4-3.1z" fill="#00e676"/></svg>
+                        <span class="store-badge-text"><small>Get it on</small><strong>Google Play</strong></span>
+                    </a>
+                </div>
             </div>
-            <div style="margin-bottom: 1rem;">
-                <span class="sd-tag">Mobile Game</span>
-                <span class="sd-tag">Android</span>
-                <span class="sd-tag">Arcade</span>
-            </div>
-            <h1>Slingshot <span style="color: #a855f7;">Defender</span></h1>
-            <p>Drag, aim, and fire! Defend your castle from endless waves of enemies across 5 epic worlds.</p>
-            <div class="store-badges">
-                <a href="https://play.google.com/store/apps/details?id=ltd.decoded.SlingshotDefender&pcampaignid=web_share" class="store-badge" target="_blank" rel="noopener noreferrer" aria-label="Get Slingshot Defender on Google Play">
-                    <svg width="20" height="22" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1L13 12.1v-.2L3.7 2.2l-.1.1z" fill="#00d2ff"/><path d="M16.3 15.2l-3.3-3.1v-.2l3.3-3.1.1.1 3.9 2.2c1.1.6 1.1 1.6 0 2.2l-3.9 2.2-.1-.3z" fill="#ffce00"/><path d="M16.4 15.1L13 12 3.6 21.7c.4.4 1 .4 1.7.1l11.1-6.3" fill="#ff3b30"/><path d="M16.4 8.9L5.3 2.6c-.7-.4-1.3-.3-1.7.1L13 12l3.4-3.1z" fill="#00e676"/></svg>
-                    <span class="store-badge-text"><small>Get it on</small><strong>Google Play</strong></span>
-                </a>
-            </div>
+            <img class="game-screen" src="assets/studio/slingshot.webp" alt="Slingshot Defender gameplay">
         </div>
     </header>
 
@@ -111,8 +109,8 @@
 
 
                 <div style="margin-top: 3rem;">
-                    <a href="/" class="btn btn-ghost">Back to Projects</a>
-                    <a href="/slingshot_privacy" class="btn btn-ghost" style="margin-left: 1rem;">Privacy Policy</a>
+                    <a href="/#all-projects" class="btn btn-ghost">Back to Projects</a>
+                    <a href="/slingshot_privacy.html" class="btn btn-ghost" style="margin-left: 1rem;">Privacy Policy</a>
                 </div>
 
             </div>
@@ -123,8 +121,8 @@
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-brand">
-                    <a href="/"><img src="img/banner_logo.PNG" alt="Decoded Lemon"></a>
-                    <p>Software development studio crafting products for the modern web and mobile era.</p>
+                    <a class="brand" href="/"><img src="assets/studio/lemon.svg" alt="">Decoded Lemon</a>
+                    <p>Independent software studio<br>South Africa</p>
                 </div>
                 <div class="footer-col">
                     <h4>Company</h4>
@@ -138,12 +136,12 @@
                 </div>
                 <div class="footer-col">
                     <h4>Legal</h4>
-                    <a href="/chore-equity-terms">Family Equity Terms</a>
-                    <a href="/papadipark-legal">PapadiPark Privacy &amp; Terms</a>
-                    <a href="/slingshot_privacy">Slingshot Defender Privacy</a>
-                    <a href="/outtastock-privacy">OuttaStock Privacy</a>
-                    <a href="/vaya-legal">Vaya Privacy &amp; Terms</a>
-                    <a href="/sprout-legal">Sprout Privacy &amp; Terms</a>
+                    <a href="/chore-equity-terms.html">Family Equity Terms</a>
+                    <a href="/papadipark-legal.html">PapadiPark Privacy &amp; Terms</a>
+                    <a href="/slingshot_privacy.html">Slingshot Defender Privacy</a>
+                    <a href="/outtastock-privacy.html">OuttaStock Privacy</a>
+                    <a href="/vaya-legal.html">Vaya Privacy &amp; Terms</a>
+                    <a href="/sprout-legal.html">Sprout Privacy &amp; Terms</a>
                 </div>
             </div>
             <div class="footer-bottom">
@@ -153,7 +151,6 @@
         </div>
     </footer>
 
-    <script src="js/theme.js"></script>
     <script src="js/main.js"></script>
 </body>
 </html>
